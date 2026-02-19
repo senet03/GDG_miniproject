@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Budget decision · can you afford it?</title>
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+  <div class="card">
+    <h1>
+       Budget compass
+    </h1>
+    <div class="subhead">enter numbers · instant verdict · no hidden fees</div>
+
+    <div class="stats-panel" id="statsPanel">
+      <div>
+        <div class="stat-label"> budget</div>
+        <div class="stat-number" id="displayBudget">—</div>
+      </div>
+      <div>
+        <div class="stat-label"> item price</div>
+        <div class="stat-number" id="displayPrice">—</div>
+      </div>
+      <div>
+        <div class="stat-label"> savings</div>
+        <div class="stat-number" id="displaySavings">— <small>(extra)</small></div>
+      </div>
+    </div>
+
+
+    <button class="decide-btn" id="decideBtn"> CAN I AFFORD IT?</button>
+
+    <div class="result-badge" id="resultMessage">click button & answer prompts</div>
+
+    <div class="footnote"> you'll be asked for budget, price & optional savings </div>
+  </div>
+</body>
+<script src="script.js"></script>
+</html>

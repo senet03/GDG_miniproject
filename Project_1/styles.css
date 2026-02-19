@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #f0f5fb 0%, #d9e4f0 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.card {
+    max-width: 700px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 3.5rem;
+    box-shadow: 0 30px 50px -20px rgba(0, 20, 40, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.6) inset;
+    padding: 2.5rem 2.2rem;
+    transition: transform 0.3s ease, box-shadow 0.4s;
+    animation: softFloat 6s infinite alternate ease-in-out;
+}
+
+@keyframes softFloat {
+    0% { transform: translateY(0px); }
+    100% { transform: translateY(-8px); }
+}
+
+.card:hover {
+    box-shadow: 0 40px 60px -15px #1e3b5b;
+}
+
+h1 {
+    font-size: 2.8rem;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #0b2b44, #2d4b6e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.25rem;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.subhead {
+    font-size: 1.2rem;
+    color: #2c3e4f;
+    border-left: 6px solid #5d8bb8;
+    padding-left: 1.2rem;
+    margin: 0.7rem 0 2rem 0;
+    font-weight: 350;
+}
+
+
+.stats-panel {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.8rem;
+    background: #edf3f9;
+    border-radius: 2.5rem;
+    padding: 2rem 1.8rem;
+    margin: 2rem 0 2.2rem 0;
+    border: 1px solid rgba(78, 128, 177, 0.3);
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.02), 0 8px 12px -8px #9bb8d4;
+    transition: all 0.25s;
+}
+
+.stats-panel > div {
+    flex: 1 1 160px;
+    background: white;
+    padding: 1.3rem 0.8rem;
+    border-radius: 2rem;
+    text-align: center;
+    box-shadow: 0 6px 12px -6px #abc0d0;
+    transition: 0.15s;
+    border: 1px solid #cbdae7;
+}
+
+.stats-panel > div:hover {
+    transform: scale(1.02);
+    background: #f6faff;
+    border-color: #7fa3c4;
+}
+
+.stat-label {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+    color: #345375;
+}
+
+.stat-number {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #0b2b3f;
+    line-height: 1.3;
+    word-break: break-word;
+}
+
+.stat-number small {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #587a9c;
+}
+
+
+.decide-btn {
+    background: #2266a8;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    font-weight: 600;
+    padding: 1.2rem 2.2rem;
+    border-radius: 60px;
+    cursor: pointer;
+    box-shadow: 0 15px 0 #0f2c44, 0 10px 25px #1e3d60;
+    letter-spacing: 1.2px;
+    width: 100%;
+    transition: all 0.1s cubic-bezier(0.2, 1.6, 0.5, 1);
+    margin: 1rem 0 0.5rem 0;
+    border: 1px solid #9bc0eb;
+}
+
+.decide-btn:hover {
+    background: #2b78c0;
+    transform: translateY(5px);
+    box-shadow: 0 10px 0 #0f2c44, 0 15px 30px #143753;
+}
+
+.decide-btn:active {
+    transform: translateY(14px);
+    box-shadow: 0 2px 0 #0f2c44, 0 8px 20px #091e2e;
+}
+
+
+.result-badge {
+    background: #e2ebf3;
+    border-radius: 3rem;
+    padding: 1.5rem 1.8rem;
+    margin: 2rem 0 0.5rem 0;
+    font-size: 1.7rem;
+    font-weight: 500;
+    border: 1px solid white;
+    color: #132b3b;
+    text-align: center;
+    transition: background-color 0.3s, border 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 10px rgba(31, 56, 86, 0.2);
+    min-height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.result-badge span {
+    font-size: 2.3rem;
+    margin-right: 6px;
+}
+
+.footnote {
+    margin-top: 1.8rem;
+    color: #3a5c7c;
+    font-size: 0.95rem;
+    text-align: center;
+    border-top: 1px dashed #9bb5cf;
+    padding-top: 1rem;
+}
+
+.highlight {
+    font-weight: 700;
+    color: #003057;
+}
